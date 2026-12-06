@@ -125,8 +125,3 @@ This project helped explore and visualize reported crimes against women across I
 
 **Author:** Pooja Shree N
 **Level:** Beginner
-- Generated insights that can support awareness, research, and policy discussions.
-- Demonstrated the application of Python libraries for real-world data analysis and visualization.
-
-## Conclusion
-This project showcases the use of Python for analyzing social issues through data analytics. By transforming raw crime data into meaningful visualizations and insights, the analysis helps improve understanding of crimes against women in India and supports data-driven decision-making.
