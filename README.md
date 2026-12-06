@@ -1,41 +1,132 @@
 # Crime-against-Women-in-India-Analysis-using-Python-Libraries
 
-Data analysis and visualization of crimes against women in India using Python libraries to identify trends, patterns, and insights through Exploratory Data Analysis (EDA).
+# Crimes Against Women in India – 2022 | Python Data Analysis
 
-This project focuses on analyzing crimes against women in India using Python-based data analysis and visualization techniques. The objective is to examine crime trends, identify patterns, perform state-wise and year-wise analysis, and generate meaningful insights through data-driven exploration.
-
-Using real-world crime datasets, the project applies data cleaning, preprocessing, statistical analysis, and visualization methods to understand the distribution and nature of crimes against women across different states and regions of India.
+## Project Overview
+This project explores crimes against women across different States and Union Territories in India for the year 2022 using Python. The analysis focuses on understanding crime patterns, comparing different crime categories, and visualizing state-wise data.
 
 ## Objectives
-- Analyze crime trends against women in India.
-- Perform state-wise and year-wise crime analysis.
-- Identify regions with higher crime rates.
-- Compare different categories of crimes against women.
+- Analyze crime data across 35 States and Union Territories.
+- Understand different categories of crimes against women.
+- Identify states with higher reported crime counts.
+- Compare major crime categories such as rape, dowry deaths, and domestic violence.
 - Visualize crime patterns using charts and graphs.
-- Generate meaningful insights through data analytics.
 
 ## Technologies Used
 - Python
-- Pandas – Data manipulation and analysis
-- NumPy – Numerical computations
+- Pandas – Data loading and manipulation
+- NumPy – Numerical calculations
 - Matplotlib – Data visualization
-- Seaborn – Statistical data visualization
+- Seaborn – Statistical visualizations
+- Plotly – Interactive charts
 - Jupyter Notebook
 
-## Features
-- Data Cleaning and Preprocessing
-- Exploratory Data Analysis (EDA)
-- Statistical Analysis
-- State-wise Crime Analysis
-- Year-wise Trend Analysis
-- Data Visualization using Charts and Graphs
-- Pattern and Trend Identification
-- Insight Generation from Datasets
+## Dataset Information
+- **Year:** 2022
+- **Records:** 35 States/UTs
+- **Columns:** 22
+- **Data format:** Excel
 
-## Project Outcomes
-- Identified crime trends across different states and years.
-- Highlighted regions with comparatively higher crime rates.
-- Provided visual representations of crime distribution and patterns.
+The dataset contains state-wise information about various crime categories, including:
+- Trafficking
+- Rape
+- Dowry Deaths
+- Acid Attack
+- Domestic Violence
+- Kidnapping/Abduction
+- Cruelty by Husband/Relatives
+- Cyber Crimes Committed Against Women
+- Total Crime Against Women (IPC & SLL)
+
+## Project Workflow
+
+### 1. Data Loading
+- Imported the required Python libraries.
+- Loaded the Excel dataset using Pandas.
+
+### 2. Data Exploration
+- Viewed the first and last records.
+- Checked dataset dimensions and column information.
+- Examined data types and missing values.
+
+### 3. Data Cleaning
+- Removed duplicate records.
+- Handled missing values using `fillna()`.
+
+### 4. Statistical Analysis
+Performed basic statistical calculations such as:
+- Mean
+- Median
+- Mode
+- Variance
+- Standard Deviation
+
+### 5. Data Visualization
+Created visualizations to understand crime patterns:
+- State-wise total crimes against women.
+- Top 10 states with reported rape cases.
+- Top 10 states with reported dowry deaths.
+- Relationship between domestic violence and cruelty by husband/relatives.
+- Distribution of selected crime categories.
+- Correlation heatmap between crime categories.
+- Comparison of major crime categories across states.
+- Interactive state-wise crime visualization using Plotly.
+
+## Key Questions Explored
+- How do total reported crimes vary across States and UTs?
+- Which states have the highest reported rape cases?
+- Which states have the highest reported dowry deaths?
+- What is the relationship between domestic violence and cruelty by husband/relatives?
+- How do selected crime categories compare across India?
+
+## Project Structure
+
+```text
+Crimes-Against-Women-Analysis/
+│
+├── Crime_Against_Women_Analysis.ipynb
+├── CRIMES AGAINST WOMEN IN INDIA (2022).xlsx
+└── README.md
+```
+
+## How to Run the Project
+
+1. Clone this repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Install the required libraries:
+
+```bash
+pip install pandas numpy matplotlib seaborn plotly openpyxl jupyter
+```
+
+3. Open Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+4. Open the notebook and run the cells.
+
+**Note:** Keep the Excel dataset in the project folder and update the file path in `pd.read_excel()` according to your system.
+
+## Skills Demonstrated
+- Python Data Analysis
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Basic Statistical Analysis
+- Data Visualization
+- Data Interpretation
+- Working with Pandas and NumPy
+
+## Conclusion
+This project helped explore and visualize reported crimes against women across Indian States and Union Territories in 2022. It demonstrates how Python libraries can be used to clean, analyze, and present data in a meaningful way.
+
+**Author:** Pooja Shree N
+**Level:** Beginner
 - Generated insights that can support awareness, research, and policy discussions.
 - Demonstrated the application of Python libraries for real-world data analysis and visualization.
 
