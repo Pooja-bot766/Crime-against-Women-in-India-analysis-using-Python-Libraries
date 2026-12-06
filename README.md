@@ -1,5 +1,3 @@
-# Crime-against-Women-in-India-Analysis-using-Python-Libraries
-
 # Crimes Against Women in India – 2022 | Python Data Analysis
 
 ## Project Overview
